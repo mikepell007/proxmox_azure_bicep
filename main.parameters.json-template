@@ -1,0 +1,34 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "vnetName": {
+      "value": "vnet-eastus2"
+    },
+    "subnetName": {
+      "value": "snet-eastus2-1"
+    },
+    "baseName": {
+      "value": "ludus4"
+    },
+    "location": {
+      "value": "eastus2"
+    },
+    "vmSize": {
+      "value": "Standard_E16ads_v6"
+    },
+    "mountPoint": {
+      "value": "/var/lib/vz"
+    },
+    "adminUsername": { "value": "<thename>" },
+    "adminPassword": { "value": "<thepass>" },
+    "shutdownNotifyEmail": { "value": "<theemail>" },
+    "allowFromSourceAddressPrefixes": {
+      "value": [
+        "xx.xxx.xx.xxx",
+        "yyy.yy.yy.yyy",
+        "zz.zz.zzz.zzz"
+      ]
+    }
+  }
+}
